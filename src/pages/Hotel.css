@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');
+
+
+
+.search-page {
+
+  display: flex;
+
+  flex-direction: column;
+
+  width: 100%;
+
+  font-family: 'DM Sans', sans-serif;
+
+  background: #F3F4F8;
+
+  min-height: 100vh;
+
+}
+
+
+
+/* ─── Hero Section with Full Background Image ─── */
+
+.hero-section {
+
+  background-image: url('/image/Home/IMG_20260425_143032_718.jpg');
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+
+  padding: 80px 24px;
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+}
+
+
+
+/* ─── Search Bar (ใช้โค้ดที่คุณส่งมาล่าสุด) ─── */
+
+.search-wrapper {
+
+  display: flex;
+
+  align-items: stretch;
+
+  gap: 12px;
+
+  padding: 16px 40px;
+
+  background: rgba(238, 240, 247, 0.85);
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border-radius: 12px;
+
+  backdrop-filter: blur(4px);
+
+}
+
+
+
+.search-field {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  background: #ECEDF6;
+
+  border: 1px solid rgba(194, 198, 213, 0.5);
+
+  border-radius: 12px;
+
+  padding: 12px 16px;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  font-family: 'DM Sans', sans-serif;
+
+  box-sizing: border-box;
+
+  min-width: 0;
+
+}
+
+
+
+.search-field--destination { flex: 3; }
+
+.search-field--dates, .search-field--travelers { flex: 1.5; }
+
+
+
+.search-field__icon { color: #1a56db; flex-shrink: 0; }
+
+.search-field__label { font-size: 12px; color: #6b7280; font-weight: 400; }
+
+.search-field__value { font-size: 15px; font-weight: 600; color: #111827; }
+
+
+
+.search-btn {
+
+  background: #005CBD;
+
+  color: #ffffff;
+
+  border: none;
+
+  border-radius: 12px;
+
+  padding: 12px 32px;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  height: 57.59px; /* ความสูงตามโค้ดที่คุณส่งมา */
+
+  align-self: center;
+
+}
+
+
+
+/* ─── Layout หลัก ─── */
+
+.search-body {
+
+  display: flex;
+
+  gap: 24px;
+
+  padding: 24px 40px;
+
+  align-items: flex-start;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+}
+
+
+
+/* ─── Sidebar (ใช้โค้ดที่คุณส่งมาล่าสุด) ─── */
+
+.filter-sidebar {
+
+  width: 256px;
+
+  flex-shrink: 0;
+
+  background: #FFFFFF;
+
+  border: 1px solid rgba(194, 198, 213, 0.2);
+
+  border-radius: 16px;
+
+  padding: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+
+  box-sizing: border-box;
+
+}
+
+
+
+.filter-header { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600; }
+
+.filter-section { display: flex; flex-direction: column; gap: 10px; }
+
+.filter-section__title { font-size: 14px; font-weight: 600; }
+
+.filter-checkbox { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #374151; }
+
+.filter-box { width: 18px; height: 18px; border: 1.5px solid #C2C6D5; border-radius: 4px; background: #fff; flex-shrink: 0; }
+
+.star--filled { color: #F59E0B; }
+
+.star--empty { color: #D1D5DB; }
+
+
+
+.filter-range-track { width: 100%; height: 4px; background: #E5E7EB; border-radius: 99px; }
+
+.filter-range-fill { width: 0%; height: 100%; background: #005CBD; }
+
+
+
+.map-btn { width: 100%; margin-top: 10px; padding: 12px; background: #fff; border: 1px solid #ddd; border-radius: 12px; cursor: pointer; }
+
+/* 
+}
+
+/* Large sale hero box (replaces orange gradient block in Summer Sales) */
+.sale-hero {
+  width: 100%;
+  height: 100%;
+  background-image: url('/image/Home/IMG_20260425_143043_069.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 8px 30px rgb(14, 14, 14);
+}
+
+@media (max-width: 768px) {
+  .sale-hero { height: 220px; }
+}
+
+
+
+/* ─── Main Content & Flash Deals ─── */
+
+.main-content { flex: 1; min-width: 0; }
+
+.results-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+
+
+
+.flash-deals-box {
+
+  background: #fff;
+
+  border: 2px solid #005CBD; /* กรอบน้ำเงินตามดีไซน์ */
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+}
+
+
+
+.flash-banner {
+
+  background: #FFF1F2;
+
+  padding: 12px 20px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  color: #BE123C;
+
+  font-weight: 600;
+
+}
+
+.timer-badge { background: #BE123C; color: #fff; padding: 2px 8px; border-radius: 4px; margin-left: 8px; }
+
+
+
+.hotel-card { display: flex; padding: 20px; gap: 20px; border-bottom: 1px solid #eee; }
+
+.hotel-image-placeholder { width: 220px; height: 140px; background: #eee; border-radius: 12px; position: relative; flex-shrink: 0; }
+
+.discount-tag { position: absolute; top: 10px; left: 10px; background: #BE123C; color: #fff; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; }
+
+
+
+.hotel-info { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+
+.stars-row { color: #F59E0B; }
+
+.price-old { text-decoration: line-through; color: #9CA3AF; font-size: 14px; }
+
+.price-new { color: #BE123C; font-size: 28px; font-weight: 700; display: block; }
+
+.claim-btn { background: #BE123C; color: #fff; border: none; padding: 10px 30px; border-radius: 8px; font-weight: 600; cursor: pointer; }
